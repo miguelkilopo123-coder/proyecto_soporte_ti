@@ -1,0 +1,112 @@
+{
+  "metricas_chatbot": {
+    "exactitud_intencion_conversacional": 1.0,
+    "escalamiento_frustracion_operativo": true,
+    "latencia_texto_media_ms": 18.46
+  },
+  "prueba_concurrencia_10_hilos": {
+    "solicitudes_exitosas": 10,
+    "total_solicitudes": 10,
+    "latencia_concurrente_media_ms": 40.21,
+    "latencia_concurrente_max_ms": 58.69
+  },
+  "verificacion_etica_privacidad": {
+    "imagenes_retenidas_en_servidor": 0,
+    "cumple_procesamiento_efimero_ram": true
+  },
+  "casos_ejecutados": [
+    {
+      "id": "CB-01",
+      "entrada": "hola buen día",
+      "http": 200,
+      "intencion_obtenida": "saludo",
+      "modo_agente": "reactivo_rapido",
+      "latencia_ms": 107.32,
+      "resultado": "PASS"
+    },
+    {
+      "id": "CB-02",
+      "entrada": "¿a qué hora abren la tienda?",
+      "http": 200,
+      "intencion_obtenida": "horario",
+      "modo_agente": "deliberativo_contextual",
+      "latencia_ms": 3.55,
+      "resultado": "PASS"
+    },
+    {
+      "id": "CB-03",
+      "entrada": "¿dónde están sus oficinas?",
+      "http": 200,
+      "intencion_obtenida": "ubicacion",
+      "modo_agente": "deliberativo_contextual",
+      "latencia_ms": 3.91,
+      "resultado": "PASS"
+    },
+    {
+      "id": "CB-04",
+      "entrada": "¿reparan laptops y venden impresoras?",
+      "http": 200,
+      "intencion_obtenida": "servicios",
+      "modo_agente": "deliberativo_contextual",
+      "latencia_ms": 3.79,
+      "resultado": "PASS"
+    },
+    {
+      "id": "CB-05",
+      "entrada": "¿qué funciones tienes?",
+      "http": 200,
+      "intencion_obtenida": "ayuda",
+      "modo_agente": "deliberativo_contextual",
+      "latencia_ms": 3.41,
+      "resultado": "PASS"
+    },
+    {
+      "id": "CB-06",
+      "entrada": "quiero hablar con un asesor humano",
+      "http": 200,
+      "intencion_obtenida": "contacto",
+      "modo_agente": "reactivo_contacto",
+      "latencia_ms": 3.63,
+      "resultado": "PASS"
+    },
+    {
+      "id": "CB-07",
+      "entrada": "muchas gracias, adiós",
+      "http": 200,
+      "intencion_obtenida": "despedida",
+      "modo_agente": "reactivo_rapido",
+      "latencia_ms": 3.6,
+      "resultado": "PASS"
+    },
+    {
+      "id": "PF-08",
+      "escenario": "PF-08 Inferencia Visual + Traza IA",
+      "http": 200,
+      "latencia_ms": 1878.08,
+      "traza_presente": true,
+      "resultado": "PASS"
+    },
+    {
+      "id": "PF-09",
+      "escenario": "PF-09 Validación Payload Vacío (HTTP 400)",
+      "http": 400,
+      "latencia_ms": null,
+      "traza_presente": true,
+      "resultado": "PASS"
+    },
+    {
+      "id": "PF-10",
+      "escenario": "PF-10 Archivo Corrupto No-Imagen (HTTP 400)",
+      "http": 400,
+      "latencia_ms": null,
+      "traza_presente": true,
+      "resultado": "PASS"
+    },
+    {
+      "id": "PF-11",
+      "escenario": "Escalamiento automático tras 3 bajas confianzas",
+      "modo_obtenido": "escalamiento_frustracion",
+      "resultado": "PASS"
+    }
+  ]
+}

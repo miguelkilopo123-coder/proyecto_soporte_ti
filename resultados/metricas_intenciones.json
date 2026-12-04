@@ -1,0 +1,23 @@
+{
+  "modelos": {
+    "NaiveBayes + BoW": {
+      "f1_macro_cv_media": 0.7386296995488172,
+      "f1_macro_cv_std": 0.04768155561630776,
+      "accuracy_test": 0.75,
+      "f1_macro_test": 0.7524886633419248
+    },
+    "NaiveBayes + TF-IDF": {
+      "f1_macro_cv_media": 0.7296474195738902,
+      "f1_macro_cv_std": 0.038631160126461964,
+      "accuracy_test": 0.8125,
+      "f1_macro_test": 0.810856883588281
+    },
+    "SVM + TF-IDF": {
+      "f1_macro_cv_media": 0.7478066378066378,
+      "f1_macro_cv_std": 0.05064407205659135,
+      "accuracy_test": 0.7875,
+      "f1_macro_test": 0.7867338801549328
+    }
+  },
+  "seleccionado": "SVM + TF-IDF"
+}

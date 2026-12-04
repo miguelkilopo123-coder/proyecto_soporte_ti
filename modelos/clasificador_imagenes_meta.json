@@ -1,0 +1,13 @@
+{
+  "clases": [
+    "escritorio",
+    "impresora",
+    "laptop",
+    "otro"
+  ],
+  "arquitectura": "efficientnet",
+  "tam_imagen": [
+    224,
+    224
+  ]
+}

@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+  escritorio     1.0000    1.0000    1.0000         3
+   impresora     1.0000    1.0000    1.0000         3
+      laptop     1.0000    1.0000    1.0000         3
+        otro     1.0000    1.0000    1.0000         3
+
+    accuracy                         1.0000        12
+   macro avg     1.0000    1.0000    1.0000        12
+weighted avg     1.0000    1.0000    1.0000        12
